@@ -1,0 +1,4 @@
+git init
+git add server.js package.json
+git commit -m "Initial commit"
+git push origin main
